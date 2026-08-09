@@ -22,7 +22,7 @@ public class QuestionController {
         return questionService.addQues(questionEntity);
     }
 
-    @GetMapping("/get{id}")
+    @GetMapping("/get/{id}")
     public QuestionEntity findById(@PathVariable Long id) {
         return questionService.findById(id);
     }
